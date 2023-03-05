@@ -1,24 +1,83 @@
-import logo from './logo.svg';
-import './App.css';
+// import Topbar from "./components/topbar/Topbar";
+import Register from "./pages/register/Register";
+import Address from "./pages/address/Address";
+import Login from "./pages/login/Login";
+import LoginAdmin from "./pages/loginAdmin/LoginAdmin";
+import LoginFaculty from "./pages/loginFaculty/LoginFaculty";
+import Write from "./pages/write/Write";
+import Webinar from "./pages/write/Webinar";
+import Settings from "./pages/settings/Settings";
+import SettingsStudent from "./pages/settings/SettingsStudent";
+import SettingsAdmin from "./pages/settings/SettingsAdmin";
+// import Single from "./pages/single/Single";
+import Home from "./pages/home/Home";
+import HomeAdmin from "./pages/homeAdmin/HomeAdmin";
+import HomeFaculty from "./pages/homeFaculty/HomeFaculty";
+import Quiz from "./pages/quiz/Quiz";
+// import ManageStudent from "./pages/managestudent/Student"
+import ManageAdminStudent from "./pages/managestudent/Managestud"
+import ManageFaculty from "./pages/manageFaculty/ManageFaculty"
+import ManageCourse from "./pages/manageCourse/ManageCourse"
+
+
+
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route
+} from "react-router-dom";
+import { useContext } from "react";
+import { Context } from "./context/Context";
+import TopbarRoute from "./components/topbar/TopbarRoute";
+import FeedBack from "./pages/feedback/Feedback";
+import Submission from "./pages/submission/Submission";
+import Performance from "./pages/performance/Performance";
+import Attendance from "./pages/attendance/Attendance";
+import Timetable from "./pages/timetable/Timetable";
+import GetFeedback from "./pages/getFeedback/GetFeeback";
 
 function App() {
+  const {user} = useContext(Context);
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      {/* <Topbar/> */}
+      <TopbarRoute/>
+      <Routes>
+        <Route path="/*" element={<Home/>} />
+        <Route path="/register" element={user ? <Home/> : <Register/>} />
+        <Route path="/address" element={user ? <Home/> : <Address/>} />
+        <Route exact path="/login" element={user ? <Home/> : <Login/>} />
+        <Route path="/login/student" element={user ? <Home/> : <Login/>} />
+        <Route path="/login/admin" element={user ? <HomeAdmin/> : <LoginAdmin/>} />
+        <Route path="/login/faculty" element={user ? <HomeFaculty/> : <LoginFaculty/>} />
+        <Route path="/admin/annoucement" element={user ? <Write/> :<Register/>} />
+        <Route path="/faculty/announcement" element={user ? <Write/> :<Register/>} />
+        <Route path="/admin/webinar" element={user ? <Webinar/> :<Register/>} />
+        <Route path={"/settings"} element={user ? <Settings/> :<Register/> } />
+        <Route path="/student/user" element={user ? <SettingsStudent/> :<Register/> } />
+        <Route path="/faculty/user" element={user ? <SettingsStudent/> :<Register/> } />
+        <Route path="/admin/user" element={user ? <SettingsAdmin/> :<Register/> } />
+        <Route path="/student/timetable" element={user ? <Timetable/> :<Register/> } />
+
+        {/* Shivansh */}
+        <Route path="/student/assesment" element={user ? <Quiz/> :<Register/> } />
+        <Route path="/faculty/student" element={user ? <ManageAdminStudent/> :<Register/> } />
+        <Route path="/faculty/viewFeedback" element={user ? <GetFeedback/>:<Register/>}/>
+        {/* MANOJ */}
+        <Route path="/admin/student" element={user ? <ManageAdminStudent/> :<Register/> } />
+        <Route path="/admin/faculty" element={user ? <ManageFaculty/> :<Register/> } />
+        <Route path="/admin/manage/*" element={user ? <Settings/> :<Register/> } />
+        <Route path="/admin/course" element={user ? <ManageCourse/>:<Register/> } />
+        {/* VEDANT */} 
+        <Route path="/student/feedback" element={user ? <FeedBack/> :<Register/> } />
+        <Route path="/student/submission" element={user ? <Submission/> :<Register/> } />
+        <Route path="/student/report" element={user ? <Performance/> :<Register/> } />
+        <Route path="/student/attendance" element={user ? <Attendance/> :<Register/> } />
+
+
+        {/* <Route path="/post/:postId" element={<Single/>} /> */}
+      </Routes>
+    </Router>
   );
 }
 

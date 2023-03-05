@@ -1,0 +1,9 @@
+.timetable{
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.TimetableImg{
+    width: 90%;
+}
