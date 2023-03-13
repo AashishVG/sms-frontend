@@ -21,8 +21,8 @@ function GetFeedback() {
   return (
     <div>
       <div className="stud">
-      <table class="table table-dark">
-  <thead>
+      <table class="table table-light">
+  <thead className='table-dark'>
     <tr>
       <th >Feedback</th>
       <th >Rating</th>

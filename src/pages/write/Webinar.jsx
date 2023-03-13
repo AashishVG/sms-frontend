@@ -13,7 +13,7 @@ export default function Write() {
                 <input type="text" placeholder="Title" className="writeInput" autoFocus={true} />
             </div>
             <div className="writeFormGroup">
-                <textarea placeholder="Tell your story...." name="" id="" cols="30" rows="10" className="writeInput writeText"></textarea>
+                <textarea placeholder="Description of webinar...." name="" id="" cols="30" rows="10" className="writeInput writeText"></textarea>
             </div>
             <button className="writeSubmit">Publish</button>
         </form>

@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+    font-size: 1em;
+}
+
+p {
+    font-size: 14px;
+    color: #262626;
+}
+
+.homesection {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.main-heading {
+    color: rgb(204, 18, 18);
+    font-size: 28px;
+}
+
+.underline {
+    height: 04px;
+    width: 6rem;
+    background-color: coral;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.bg-c-light {
+    background-color: rgba(128, 128, 128, 0.178);
+}
+
+.btnhome {
+    margin-bottom: 20px;
+}
+
+.slidetext {
+    color: white;
+}
+
+.courseimage {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.carouselsize {
+    width: 100%;
+    height: 85vh;
+    object-fit: cover;
+    object-position: center;
+}
+
+.coursepageunderline {
+    width: 340px;
+}
+
+.footer {
+    margin-top: 10px;
+    padding-top: 10px;
+}
+
+.footer a {
+    color: #fff;
+    text-decoration: none !important;
+}
+
+.footer a:hover {
+    color: grey;
+}
+
+.hrfooter {
+    border: 2px solid white;
+}
+
+.footercopywrite p {
+    color: #fff;
+}
+
+.footercopywrite {
+    flex-wrap: wrap;
+    display: flex;
+    align-content: center;
+    flex-direction: column;
+}

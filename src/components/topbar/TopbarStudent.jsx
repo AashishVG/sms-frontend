@@ -4,6 +4,7 @@ import { Context } from '../../context/Context';
 import './topbar.css'
 import AOS from "aos"
 import "aos/dist/aos.css"
+import Logo from '../../Images/logo.png'
 
 export default function Topbar() {
   const {user,dispatch} = useContext(Context);
@@ -16,10 +17,11 @@ export default function Topbar() {
   return (
     <div className='top' data-aos="fade-down">
         <div className="topLeft">
-        <i className="topIcon fa-brands fa-square-facebook"></i>
-        <i className="topIcon fa-brands fa-square-twitter"></i>
-        <i className="topIcon fa-brands fa-square-pinterest"></i>
-        <i className="topIcon fa-brands fa-square-instagram"></i>
+          <img src={Logo}></img>
+        <Link to={"https://www.facebook.com"} className="link"><i className="topIcon fa-brands fa-square-facebook"></i></Link>
+        <Link to={"https://www.twitter.com"} className="link"><i className="topIcon fa-brands fa-square-twitter"></i></Link>
+        <Link to={"https://www.pinterest.com"} className="link"><i className="topIcon fa-brands fa-square-pinterest"></i></Link>
+        <Link to={"https://www.instagram.com"} className="link"><i className="topIcon fa-brands fa-square-instagram"></i></Link>
         </div>
         <div className="topCenter" data-aos="fade-down">
             <ul className="topList">

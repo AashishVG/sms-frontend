@@ -1,4 +1,5 @@
 .top{
+    margin-top: 4px;
     width: 100%;
     height: 50px;
     background-color: white;
@@ -24,6 +25,11 @@
 }
 .topCenter{
     flex: 6;
+}
+.topLeft > img{
+    height: 40px;
+    margin-right: 20px;
+
 }
 
 .topImage{

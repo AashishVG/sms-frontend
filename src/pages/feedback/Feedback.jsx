@@ -1,5 +1,5 @@
 import { Typography} from "antd"
-import { Link} from "react-router-dom";
+import { Link, useNavigate} from "react-router-dom";
 import React, { useContext, useState } from 'react';
 import {Rate} from "antd"
 import axios from "axios";
@@ -7,6 +7,7 @@ import { Context } from "../../context/Context";
 
 function FeedBack(){
   const {user}=useContext(Context)
+  const navigate = useNavigate();
   
     const [first,setfirst]=useState();
     const [second,setsecond]=useState();
@@ -38,7 +39,7 @@ function FeedBack(){
     });
       
       
-      const res=await axios.post("http://localhost:7080/feedback",details,customConfig)
+      const res=await axios.post("http://localhost:7080/feedback",details,customConfig).then(()=>navigate("/student"))
       console.log(res)
     }
      return<div>

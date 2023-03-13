@@ -26,7 +26,7 @@ const [contact,setContact] = useState("")
   useEffect(() => {
     console.log("/"+search.split("=")[0].substring(1)+"/"+search.split("=")[1])
     const fetchStudent = async () => {
-      const res = await axios.get("/"+search.split("=")[0].substring(1)+"/"+search.split("=")[1]);
+      const res = await axios.get("http://localhost:7080/"+search.split("=")[0].substring(1)+"/"+search.split("=")[1]);
       console.log(res.data)
       setStud(res.data);
     };
