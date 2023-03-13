@@ -53,7 +53,7 @@ export default function Quiz() {
 	useEffect( ()=>{
 		console.log(user)
 		console.log(score)
-		score && axios.post("/assesment",JSON.stringify({
+		score && axios.post("http://localhost:7080/assesment",JSON.stringify({
 			"name": "java",
 			"scheduled": "2023-02-12",
 			"duration": 2,

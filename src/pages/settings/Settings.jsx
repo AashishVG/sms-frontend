@@ -60,7 +60,7 @@ const handleSubmit=async (e)=>{
     "id": user.courseid
 }
 });
-  await axios.put(`/${user.role.toLowerCase()}/${user.id}`,details,customConfig).then(res=>{
+  await axios.put(`http://localhost:7080/${user.role.toLowerCase()}/${user.id}`,details,customConfig).then(res=>{
   console.log(res)
   navigate("/admin")
 }).catch(err=>{
