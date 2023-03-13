@@ -74,7 +74,7 @@ function FeedBack(){
             <label htmlFor=""><h5>Studentid : {user.id}</h5></label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
             {/* <input type="text" className="registerInput"  placeholder="Enter your ID..." onChange={e=>setsid(e.target.value)}/> */}
             <br></br><br></br>
-            <label><h5>Enterfeedback  </h5>   </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <label><h5>Enter feedback  </h5>   </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
             <input type="textarea" className="registerInput" placeholder="Enter Feedback..." onChange={e=>setfeed(e.target.value)} style={{width:200,height:140}}/><br></br><br></br>
             {/* <Form> */}
       {/* <Form.Group  className="mb-3" controlId="exampleForm.ControlTextarea1">

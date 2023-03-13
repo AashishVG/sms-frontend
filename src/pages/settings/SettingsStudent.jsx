@@ -41,7 +41,7 @@ const handleSubmit=async (e)=>{
     "username": username,
     "email": email,
     "contact": contact,
-    "role": role,
+    "role": user.role,
     "address": {
         "buildingNo": buildingNo,
         "street": street,
@@ -49,9 +49,9 @@ const handleSubmit=async (e)=>{
         "state": state,
         "pincode": pincode
     },
-//     "course": {
-//     "id": courseid
-// }
+    "course": {
+    "id": user.courseid
+}
 });
   const link=role.charAt(0).toUpperCase()+role.substring(1).toLowerCase();
   console.log(link)
