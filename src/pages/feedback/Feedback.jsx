@@ -39,7 +39,7 @@ function FeedBack(){
     });
       
       
-      const res=await axios.post("http://localhost:7080/feedback",details,customConfig).then(()=>navigate("/student"))
+      const res=await axios.post("/api/feedback",details,customConfig).then(()=>navigate("/student"))
       console.log(res)
     }
      return<div>

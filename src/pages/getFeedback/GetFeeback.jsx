@@ -10,7 +10,7 @@ function GetFeedback() {
   // const [studentCourse, setstudentCourse] = useState([]);
 
   React.useEffect(() => {
-    axios.get("http://localhost:7080/feedback").then((response) => {
+    axios.get("/api/feedback").then((response) => {
       setstudentFeedback(response.data);
       // setstudentFaculty((response.data.faculty));
       // setstudentCourse((response.data.faculty.));

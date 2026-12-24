@@ -10,7 +10,7 @@ import { Link } from 'react-router-dom';
 function Managefacultys() {
     const [faculty, setfaculty] = useState([]);
     React.useEffect( () => {
-         axios.get("http://localhost:7080/faculty").then((response) => {
+         axios.get("/api/faculty").then((response) => {
             setfaculty((response.data));
             // console.log(faculty)
         });
@@ -36,7 +36,7 @@ function Managefacultys() {
         //     return fid.id !== sid;
         // })
 
-        await axios.delete(`http://localhost:7080/faculty/${id}`)
+        await axios.delete(`/api/faculty/${id}`)
             .then(res => {
                 console.log(res);
                 console.log(res.data);

@@ -16,7 +16,7 @@ export default function Login() {
   const handleSubmit=async (e)=>{
     e.preventDefault()
     dispatch({type:"LOGIN_START"});
-    await axios.post("http://localhost:7080/login/student",{email:userRef.current.value,password:passwordRef.current.value}).then(res=>{
+    await axios.post("/api/login/student",{email:userRef.current.value,password:passwordRef.current.value}).then(res=>{
       dispatch({type:"LOGIN_SUCCESS",payload:res.data});
       navigate("/student")
     }).catch(err=>{

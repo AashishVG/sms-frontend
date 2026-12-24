@@ -26,7 +26,7 @@ const [contact,setContact] = useState("")
   useEffect(() => {
     console.log("/"+search.split("=")[0].substring(1)+"/"+search.split("=")[1])
     const fetchStudent = async () => {
-      const res = await axios.get("http://localhost:7080/"+search.split("=")[0].substring(1)+"/"+search.split("=")[1]);
+      const res = await axios.get("/api/"+search.split("=")[0].substring(1)+"/"+search.split("=")[1]);
       console.log(res.data)
       setStud(res.data);
     };
@@ -60,7 +60,7 @@ const handleSubmit=async (e)=>{
     "id": user.courseid
 }
 });
-  await axios.put(`http://localhost:7080/${user.role.toLowerCase()}/${user.id}`,details,customConfig).then(res=>{
+  await axios.put(`/api/${user.role.toLowerCase()}/${user.id}`,details,customConfig).then(res=>{
   console.log(res)
   navigate("/faculty")
 }).catch(err=>{

@@ -55,7 +55,7 @@ const handleSubmit=async (e)=>{
 });
   const link=role.charAt(0).toUpperCase()+role.substring(1).toLowerCase();
   console.log(link)
-  const res=await axios.put(`http://localhost:7080/${user.role.toLowerCase()}/${user.id}`,details,customConfig).then(res=>{dispatch({type:"LOGIN_SUCCESS",payload:res.data});
+  const res=await axios.put(`/api/${user.role.toLowerCase()}/${user.id}`,details,customConfig).then(res=>{dispatch({type:"LOGIN_SUCCESS",payload:res.data});
   console.log(res)
   navigate(`/${link}`);
   console.log(`/${link}/${user.id}`)
@@ -70,7 +70,7 @@ const handleDelete = async()=>{
   setRole(user.role);
   // const link=role.charAt(0).toUpperCase()+role.substring(1).toLowerCase();
   console.log(`/${user.role.toLowerCase()}/${user.id}`)
-  await axios.delete(`http://localhost:7080/${user.role.toLowerCase()}/${user.id}`).then(()=>{
+  await axios.delete(`/api/${user.role.toLowerCase()}/${user.id}`).then(()=>{
     dispatch({type:"LOGOUT"})
     alert("User deleted !!!")
     navigate("/")

@@ -10,7 +10,7 @@ function Attendance() {
     const [userid,setuserid]=useState("");
     const {user}=useContext(Context)
     React.useEffect(() => {
-        axios.get(`http://localhost:7080/attendance/student/${user.id}`).then((response) => {
+        axios.get(`/api/attendance/student/${user.id}`).then((response) => {
             setstudent((response.data));
            setuserid((response.data.student))
         });

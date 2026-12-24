@@ -42,7 +42,7 @@ export default function Register() {
     });
     const link = role.toLowerCase();
     console.log(link)
-    const res = await axios.post(`http://localhost:7080/${link}`, details, customConfig).then(() => {
+    const res = await axios.post(`/api/${link}`, details, customConfig).then(() => {
       navigate("/login")
     })
     console.log(res)

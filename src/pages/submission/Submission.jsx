@@ -33,7 +33,7 @@ const handleSubmit=async (e)=>{
 });
   
   
-  const res=await axios.post("http://localhost:7080/submission",details,customConfig)
+  const res=await axios.post("/api/submission",details,customConfig)
   console.log(res)
 }
 // 

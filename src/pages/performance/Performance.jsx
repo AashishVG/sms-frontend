@@ -8,7 +8,7 @@ function Performance(){
     const [userinfo, setuserinfo] = useState([]);
     const {user}= useContext(Context)
     useEffect( () =>{
-        axios.get("http://localhost:7080/assesment").then((response) => {
+        axios.get("/api/assesment").then((response) => {
         console.log((response.data));
         setuserinfo(response.data)
       }).catch(err=>console.log(err))

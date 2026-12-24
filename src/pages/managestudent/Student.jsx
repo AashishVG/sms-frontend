@@ -3,7 +3,7 @@ import axios from "axios";
 import "./Student.css";
 import '../../../node_modules/bootstrap/dist/css/bootstrap.min.css';
 
-const baseURL = "http://localhost:7080/student";
+const baseURL = "/api/student";
 
 function Student() {
   const [student, setStudent] = useState([]);

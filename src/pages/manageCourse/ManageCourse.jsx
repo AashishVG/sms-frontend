@@ -8,7 +8,7 @@ import 'react-toastify/dist/ReactToastify.css';
 function Managecourse() {
     const [courses, setcourses] = useState([]);
     React.useEffect( () => {
-         axios.get("http://localhost:7080/course").then((response) => {
+         axios.get("/api/course").then((response) => {
             setcourses((response.data));
         });
     }, []);
@@ -26,7 +26,7 @@ function Managecourse() {
             theme: "dark",
         });
 
-        await axios.delete(`http://localhost:7080/course/${id}`)
+        await axios.delete(`/api/course/${id}`)
             .then(res => {
                 console.log(res);
                 console.log(res.data);
